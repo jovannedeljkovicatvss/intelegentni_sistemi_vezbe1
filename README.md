@@ -1,4 +1,4 @@
-# intelegentni_sistemi_vezbe1
+# intelegentni_sistemi_vezba1
 
 **Zadatak 11. Pregled skupa o kvalitetu vazduha**
 
